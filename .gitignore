@@ -1,0 +1,18 @@
+# インポート時に scripts/Import-ExcelMacros-Simple.ps1 が自動生成するバックアップ
+*.bak_*
+
+# scripts/ が書き出す実行ログ
+_export_*.log
+_import_*.log
+
+# Excel のロック / 一時ファイル
+~$*
+*.tmp
+
+# Claude Code のユーザーローカル設定
+.claude/settings.local.json
+
+# OS / エディタ
+Thumbs.db
+.DS_Store
+.vscode/
